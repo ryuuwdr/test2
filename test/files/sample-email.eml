@@ -1,0 +1,176 @@
+Delivered-To: fher.cardoza@gmail.com
+Received: by 2002:a05:6638:2582:b0:5c8:f8ed:49cd with SMTP id s2csp361764jat;
+        Wed, 14 Jan 2026 08:36:34 -0800 (PST)
+X-Received: by 2002:a2e:be0b:0:b0:382:b559:8336 with SMTP id 38308e7fff4ca-38360795119mr11589441fa.22.1768408594006;
+        Wed, 14 Jan 2026 08:36:34 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1768408593; cv=none;
+        d=google.com; s=arc-20240605;
+        b=bmn9OonYWKekhQDSalzkhUvlBoszZ4kHpwxpLtV/g3uqYL2EofH7GaDiK9h+LnUDup
+         NZtNFMA4ccgi6frVHHCDPxBxGYPOcaKsvIUOGaHgvoMsW9XFQIeCUZQMR5AFSAIOV13U
+         njQMZ/A9r8q8tfAQJCQ9O83ANR9tddQ8vc1OglrUmGN3+HdyJdYMuNNQuIzWaq3/b0Gs
+         SbdGQIXmrsAMZNWiT0L6axhesPJ/P9tMzYs3rIl6sOBB0P8uSjIN41H0Mvaq1g7e5USh
+         xvqLiy6JgJ8E+wt7+UE04qKrbAIh87ZEekSvBFcqhz7amIW8SLNk7uropr9WjluYnFmV
+         +pVg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=eA3GDxQCKbRrqGZdWFG+Gn7DuhzoxJ44RLHDO7ku3qs=;
+        fh=uv4PlPXfRwQaA2TCfXYcV1GH4uHy6ekmeZHOFrou7lE=;
+        b=XtrRLgueMdQ5o6I8jR4jGYxfj/P+KyCd1PgB/JDHfjr6jiflmQUENEaeio8VKpdWui
+         qaPcYi66UnmXqt/erYcdd+aNjDA9g8YLdnL+F/BM9KzO9kYnZzDXxBkEDPgXGtx+gOYS
+         AnMeVgBWhRdxdKk5YH+Ppt6hiTKORwn5LQrJgEOI0CncgV1wyH+gZVr4Hm3/OLWCIE9G
+         6dS7BTv10oIOb0gVu9HBcc55rKx10giMF9w4TJ3Gxppg8DDiW6XGkcH9luWdweezkUJF
+         QuhNjSieflHMnA3eX4gkNUY5wqwlIwF+uZ3BOHbIPQE9yjmCtnA9hIvxG/s5ai6wjyLt
+         RcyA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=aUWEJQAm;
+       spf=pass (google.com: domain of fheryuga14@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=fheryuga14@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <fheryuga14@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 38308e7fff4ca-382eb398372sor42055631fa.1.2026.01.14.08.36.33
+        for <fher.cardoza@gmail.com>
+        (Google Transport Security);
+        Wed, 14 Jan 2026 08:36:33 -0800 (PST)
+Received-SPF: pass (google.com: domain of fheryuga14@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=aUWEJQAm;
+       spf=pass (google.com: domain of fheryuga14@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=fheryuga14@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1768408593; x=1769013393; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=eA3GDxQCKbRrqGZdWFG+Gn7DuhzoxJ44RLHDO7ku3qs=;
+        b=aUWEJQAmTZhZ+esMELx9Id6PfiuATS730DvEJsZp6Thoqe1sEIoE+qfD4D5DBEl1ZL
+         fqyBHZ3yVqqLw6XC3KCPryHE/HaO6QEvzd6COY2OH4gZwUvXJtFELA1mC6FtD5Wv+cM3
+         tt3rWoJknivSWFBgV56lShgbPVJcMH29WJdCMNgE8dYpLrwoVpToRrwWf8jyGjIRDhVZ
+         LNIM4/gJ9/LOEjX6YRM2qG2Xj8jyyt4i9wW6RsZPrBkhZ2L77eOnseEUyf8kF1jq/vr+
+         jQRx4eDXwU/PS3jW7IvkAPyvxk92h7SAZHV5BW9ANmbtH2pwwk6cdNNDdnNPkeHb8nwM
+         W9+g==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1768408593; x=1769013393;
+        h=to:subject:message-id:date:from:mime-version:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=eA3GDxQCKbRrqGZdWFG+Gn7DuhzoxJ44RLHDO7ku3qs=;
+        b=lVaXV1OgAuY6KXUl8VkSszvhwJXxIwnnKt1oJlf20ijqdyhT84NEPJYaMwWj7Zp8Xg
+         ZYX/d25Rth7UYsZAmDxN4YEjOhwkEOe4FvtnhhVXm9PrQUn3OHbkKFvT4kCrLFWl8daF
+         XWzhabv2RCKaHcB41RnMrkhZ/i7jSBMCSR8nbYsIxUGudCSala5jwjc4CtB18e4TCwkJ
+         S3+XVAXCQf9Lm29YMClnkMNIQDGUqVdfDt2P79l+nde/FCiYJ9azI/Qz14JlwloeIVM2
+         Nk4psv6cHx1cN1Uuq11CzT4bNe+9bMfgzv/DDoH/BsJSb/lSaeNsBwMlMvmxKpFMeU34
+         GoVQ==
+X-Gm-Message-State: AOJu0YyfrE4YNDe8F1mNXO/Z+e3z9nASH/ELpUikOSG31KSZXYsjUZ4A
+	wFKvJxxBmvqdOfwvNKxLUfOJFwwXN4KnzWQSq0o6Eg4HOLChr6M4xpZG4DADgRkmRkPiYMErKsp
+	7MeuVlzhBw80/yqCb23fw+FgPOn2nN8H8vA==
+X-Gm-Gg: AY/fxX7RbAW6dcHQpoGuEpiasDgqelmFLNCk5v+HQRxgUgn6HRyz2FI/j98FcvOfW7L
+	zCWIlyc2FI+9Peai2nNFtN334oVlrlSrBZTO9AUeHFLYC2UbfucEALtZh54yb78aqxReCf6s9SB
+	PvpqwOA8zB2LwATMGMDeB7qoZ12uvSl0kYf03YiT5cfHoCzHkLUCd7C9nsNb4zK8Do5quqipG3A
+	MNxc/4opBcpPtFSkUMS90lge8E3tZbajYyQZ42OMni+W31Opqt80P4sLk0MKDUY2BJ+
+X-Received: by 2002:a2e:bc14:0:b0:375:db6e:fac9 with SMTP id
+ 38308e7fff4ca-383607dd227mr9945521fa.31.1768408592861; Wed, 14 Jan 2026
+ 08:36:32 -0800 (PST)
+MIME-Version: 1.0
+From: Fher <fheryuga14@gmail.com>
+Date: Wed, 14 Jan 2026 10:36:21 -0600
+X-Gm-Features: AZwV_QizjNu28LfyzDGTCcR57F3gM3rY29F9jmoMm5pLE4eXM0LELgDAFolCdWI
+Message-ID: <CACmOtNbegMvABXN5sEPBLPvWb1=CkDotXEWhr9Sddw-qfZNJ9A@mail.gmail.com>
+Subject: Email with attachment
+To: Test <fher.cardoza@gmail.com>
+Content-Type: multipart/mixed; boundary="000000000000fee68806485bb5a5"
+
+--000000000000fee68806485bb5a5
+Content-Type: multipart/alternative; boundary="000000000000fee68406485bb5a3"
+
+--000000000000fee68406485bb5a3
+Content-Type: text/plain; charset="UTF-8"
+
+JSON attachment
+
+--000000000000fee68406485bb5a3
+Content-Type: text/html; charset="UTF-8"
+
+<div dir="ltr"><div class="gmail_default" style="font-family:&quot;comic sans ms&quot;,sans-serif">JSON attachment</div><br></div>
+
+--000000000000fee68406485bb5a3--
+--000000000000fee68806485bb5a5
+Content-Type: application/json; name="test.json"
+Content-Disposition: attachment; filename="test.json"
+Content-Transfer-Encoding: base64
+Content-ID: <f_mke8rpay0>
+X-Attachment-Id: f_mke8rpay0
+
+ew0KICAiUmVjb3JkcyI6IFsNCiAgICB7DQogICAgICAiZXZlbnRWZXJzaW9uIjogIjEuMCIsDQog
+ICAgICAic2VzIjogew0KICAgICAgICAicmVjZWlwdCI6IHsNCiAgICAgICAgICAidGltZXN0YW1w
+IjogIjIwMTUtMDktMTFUMjA6MzI6MzMuOTM2WiIsDQogICAgICAgICAgInByb2Nlc3NpbmdUaW1l
+TWlsbGlzIjogMjIyLA0KICAgICAgICAgICJyZWNpcGllbnRzIjogWw0KICAgICAgICAgICAgInJl
+Y2lwaWVudEBleGFtcGxlLmNvbSINCiAgICAgICAgICBdLA0KICAgICAgICAgICJzcGFtVmVyZGlj
+dCI6IHsNCiAgICAgICAgICAgICJzdGF0dXMiOiAiUEFTUyINCiAgICAgICAgICB9LA0KICAgICAg
+ICAgICJ2aXJ1c1ZlcmRpY3QiOiB7DQogICAgICAgICAgICAic3RhdHVzIjogIlBBU1MiDQogICAg
+ICAgICAgfSwNCiAgICAgICAgICAic3BmVmVyZGljdCI6IHsNCiAgICAgICAgICAgICJzdGF0dXMi
+OiAiUEFTUyINCiAgICAgICAgICB9LA0KICAgICAgICAgICJka2ltVmVyZGljdCI6IHsNCiAgICAg
+ICAgICAgICJzdGF0dXMiOiAiUEFTUyINCiAgICAgICAgICB9LA0KICAgICAgICAgICJkbWFyY1Zl
+cmRpY3QiOiB7DQogICAgICAgICAgICAic3RhdHVzIjogIlBBU1MiDQogICAgICAgICAgfSwNCiAg
+ICAgICAgICAiZG1hcmNQb2xpY3kiOiAicmVqZWN0IiwNCiAgICAgICAgICAiYWN0aW9uIjogew0K
+ICAgICAgICAgICAgInR5cGUiOiAiU05TIiwNCiAgICAgICAgICAgICJ0b3BpY0FybiI6ICJhcm46
+YXdzOnNuczp1cy1lYXN0LTE6MDEyMzQ1Njc4OTEyOmV4YW1wbGUtdG9waWMiDQogICAgICAgICAg
+fQ0KICAgICAgICB9LA0KICAgICAgICAibWFpbCI6IHsNCiAgICAgICAgICAidGltZXN0YW1wIjog
+IjIwMTUtMDktMTFUMjA6MzI6MzMuOTM2WiIsDQogICAgICAgICAgInNvdXJjZSI6ICI2MTk2NzIz
+MC03QTQ1LTRBOUQtQkVDOS04N0NCQ0YyMjExQzlAZXhhbXBsZS5jb20iLA0KICAgICAgICAgICJt
+ZXNzYWdlSWQiOiAiZDZpaXRvYms3NXVyNDRwOGtkbm5wN2cybjgwMCIsDQogICAgICAgICAgImRl
+c3RpbmF0aW9uIjogWw0KICAgICAgICAgICAgInJlY2lwaWVudEBleGFtcGxlLmNvbSINCiAgICAg
+ICAgICBdLA0KICAgICAgICAgICJoZWFkZXJzVHJ1bmNhdGVkIjogZmFsc2UsDQogICAgICAgICAg
+ImhlYWRlcnMiOiBbDQogICAgICAgICAgICB7DQogICAgICAgICAgICAgICJuYW1lIjogIlJldHVy
+bi1QYXRoIiwNCiAgICAgICAgICAgICAgInZhbHVlIjogIjwwMDAwMDE0ZmJlMWMwOWNmLTdjYjlm
+NzA0LTc1MzEtNGU1My04OWExLTVmYTk3NDRmNWViNi0wMDAwMDBAYW1hem9uc2VzLmNvbT4iDQog
+ICAgICAgICAgICB9LA0KICAgICAgICAgICAgew0KICAgICAgICAgICAgICAibmFtZSI6ICJSZWNl
+aXZlZCIsDQogICAgICAgICAgICAgICJ2YWx1ZSI6ICJmcm9tIGE5LTE4My5zbXRwLW91dC5hbWF6
+b25zZXMuY29tIChhOS0xODMuc210cC1vdXQuYW1hem9uc2VzLmNvbSBbNTQuMjQwLjkuMTgzXSkg
+YnkgaW5ib3VuZC1zbXRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tIHdpdGggU01UUCBpZCBkNmlp
+dG9iazc1dXI0NHA4a2RubnA3ZzJuODAwIGZvciByZWNpcGllbnRAZXhhbXBsZS5jb207IEZyaSwg
+MTEgU2VwIDIwMTUgMjA6MzI6MzMgKzAwMDAgKFVUQykiDQogICAgICAgICAgICB9LA0KICAgICAg
+ICAgICAgew0KICAgICAgICAgICAgICAibmFtZSI6ICJES0lNLVNpZ25hdHVyZSIsDQogICAgICAg
+ICAgICAgICJ2YWx1ZSI6ICJ2PTE7IGE9cnNhLXNoYTI1NjsgcT1kbnMvdHh0OyBjPXJlbGF4ZWQv
+c2ltcGxlOyBzPXVnN25idGY0Z2NjbWxwd2ozMjJheDNwNm93Nnlmc3VnOyBkPWFtYXpvbnNlcy5j
+b207IHQ9MTQ0MjAwMzU1MjsgaD1Gcm9tOlRvOlN1YmplY3Q6TUlNRS1WZXJzaW9uOkNvbnRlbnQt
+VHlwZTpDb250ZW50LVRyYW5zZmVyLUVuY29kaW5nOkRhdGU6TWVzc2FnZS1JRDpGZWVkYmFjay1J
+RDsgYmg9RFdyM0lPbVlXb1hDQTlBUnFHQy9VYU9EZmdoZmZpd0ZOUkliMk1ja3l0ND07IGI9cDR1
+a1VEU0ZxaHFpdWIrelBSMERXMWtwN29KWmFrcnp1cHI2TEJlNnNVdXZxcEJraWc1NlV6VXdjMjly
+RmJKRiBobFgzT3Y3RGVZVk5vTjM4c3Rxd3NGOGl2Y2FqWHBRc1hSQzFjVzl6OHg4NzVKMDQxckNs
+QWpWN0VHYkxtdWRWcFBYIDRoSHN0MVhQeVg1d21nZEhJaG1VdWg4b1pLcFZxR2k2YkhHenpmN2c9
+Ig0KICAgICAgICAgICAgfSwNCiAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgIm5hbWUiOiAi
+RnJvbSIsDQogICAgICAgICAgICAgICJ2YWx1ZSI6ICJzZW5kZXJAZXhhbXBsZS5jb20iDQogICAg
+ICAgICAgICB9LA0KICAgICAgICAgICAgew0KICAgICAgICAgICAgICAibmFtZSI6ICJUbyIsDQog
+ICAgICAgICAgICAgICJ2YWx1ZSI6ICJyZWNpcGllbnRAZXhhbXBsZS5jb20iDQogICAgICAgICAg
+ICB9LA0KICAgICAgICAgICAgew0KICAgICAgICAgICAgICAibmFtZSI6ICJTdWJqZWN0IiwNCiAg
+ICAgICAgICAgICAgInZhbHVlIjogIkV4YW1wbGUgc3ViamVjdCINCiAgICAgICAgICAgIH0sDQog
+ICAgICAgICAgICB7DQogICAgICAgICAgICAgICJuYW1lIjogIk1JTUUtVmVyc2lvbiIsDQogICAg
+ICAgICAgICAgICJ2YWx1ZSI6ICIxLjAiDQogICAgICAgICAgICB9LA0KICAgICAgICAgICAgew0K
+ICAgICAgICAgICAgICAibmFtZSI6ICJDb250ZW50LVR5cGUiLA0KICAgICAgICAgICAgICAidmFs
+dWUiOiAidGV4dC9wbGFpbjsgY2hhcnNldD1VVEYtOCINCiAgICAgICAgICAgIH0sDQogICAgICAg
+ICAgICB7DQogICAgICAgICAgICAgICJuYW1lIjogIkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmci
+LA0KICAgICAgICAgICAgICAidmFsdWUiOiAiN2JpdCINCiAgICAgICAgICAgIH0sDQogICAgICAg
+ICAgICB7DQogICAgICAgICAgICAgICJuYW1lIjogIkRhdGUiLA0KICAgICAgICAgICAgICAidmFs
+dWUiOiAiRnJpLCAxMSBTZXAgMjAxNSAyMDozMjozMiArMDAwMCINCiAgICAgICAgICAgIH0sDQog
+ICAgICAgICAgICB7DQogICAgICAgICAgICAgICJuYW1lIjogIk1lc3NhZ2UtSUQiLA0KICAgICAg
+ICAgICAgICAidmFsdWUiOiAiPDYxOTY3MjMwLTdBNDUtNEE5RC1CRUM5LTg3Q0JDRjIyMTFDOUBl
+eGFtcGxlLmNvbT4iDQogICAgICAgICAgICB9LA0KICAgICAgICAgICAgew0KICAgICAgICAgICAg
+ICAibmFtZSI6ICJYLVNFUy1PdXRnb2luZyIsDQogICAgICAgICAgICAgICJ2YWx1ZSI6ICIyMDE1
+LjA5LjExLTU0LjI0MC45LjE4MyINCiAgICAgICAgICAgIH0sDQogICAgICAgICAgICB7DQogICAg
+ICAgICAgICAgICJuYW1lIjogIkZlZWRiYWNrLUlEIiwNCiAgICAgICAgICAgICAgInZhbHVlIjog
+IjEudXMtZWFzdC0xLktydjJGS3BGZFdWK0tVWXczUWQ2d2NwUEo0U3YvcE9QcEVQU0huMnUybzQ9
+OkFtYXpvblNFUyINCiAgICAgICAgICAgIH0NCiAgICAgICAgICBdLA0KICAgICAgICAgICJjb21t
+b25IZWFkZXJzIjogew0KICAgICAgICAgICAgInJldHVyblBhdGgiOiAiMDAwMDAxNGZiZTFjMDlj
+Zi03Y2I5ZjcwNC03NTMxLTRlNTMtODlhMS01ZmE5NzQ0ZjVlYjYtMDAwMDAwQGFtYXpvbnNlcy5j
+b20iLA0KICAgICAgICAgICAgImZyb20iOiBbDQogICAgICAgICAgICAgICJzZW5kZXJAZXhhbXBs
+ZS5jb20iDQogICAgICAgICAgICBdLA0KICAgICAgICAgICAgImRhdGUiOiAiRnJpLCAxMSBTZXAg
+MjAxNSAyMDozMjozMiArMDAwMCIsDQogICAgICAgICAgICAidG8iOiBbDQogICAgICAgICAgICAg
+ICJyZWNpcGllbnRAZXhhbXBsZS5jb20iDQogICAgICAgICAgICBdLA0KICAgICAgICAgICAgImNj
+IjogWw0KICAgICAgICAgICAgICAiY2NAZXhhbXBsZS5jb20iLA0KICAgICAgICAgICAgICAiY2My
+QGV4YW1wbGUuY29tIg0KICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICJtZXNzYWdlSWQiOiAi
+PDYxOTY3MjMwLTdBNDUtNEE5RC1CRUM5LTg3Q0JDRjIyMTFDOUBleGFtcGxlLmNvbT4iLA0KICAg
+ICAgICAgICAgInN1YmplY3QiOiAiRXhhbXBsZSBzdWJqZWN0Ig0KICAgICAgICAgIH0NCiAgICAg
+ICAgfQ0KICAgICAgfSwNCiAgICAgICJldmVudFNvdXJjZSI6ICJhd3M6c2VzIg0KICAgIH0NCiAg
+XQ0KfQ==
+--000000000000fee68806485bb5a5--

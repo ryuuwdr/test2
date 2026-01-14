@@ -1,0 +1,15 @@
+.git
+.gitignore
+.dockerignore
+
+node_modules
+dist
+*.log
+*.md
+.git
+coverage
+
+Dockerfile
+README.md
+.editorconfig
+.prettierrc

@@ -1,0 +1,93 @@
+Delivered-To: fher.cardoza@gmail.com
+Received: by 2002:a05:6638:2582:b0:5c8:f8ed:49cd with SMTP id s2csp437865jat;
+        Wed, 14 Jan 2026 10:26:34 -0800 (PST)
+X-Received: by 2002:a05:6512:3b10:b0:59b:6c03:74a8 with SMTP id 2adb3069b0e04-59ba0f73a21mr1302091e87.10.1768415193978;
+        Wed, 14 Jan 2026 10:26:33 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1768415193; cv=none;
+        d=google.com; s=arc-20240605;
+        b=PHEUf/mJbynVET+WgWhUI3jSKI1L4IeGwH8g8rtskOnh/xUpzXDP0FFpxT48VbxJg+
+         wUMlpnMANZxr9y9O1rWx8utUayjP8AqXaXxbBSCNg67mGW5vABaHrQBxg4R7l8ZClxEB
+         wm3q5CoHoLeJH0WnaV5lSzWj/JKLc12DDyb4WpPLXzEYeP2+WMsxlgA2vfITVmMRCwoj
+         vCjsHfcwwAY/6VpG9FFOyeDb1MWHSkjKImbh3GYUCSsldhDSHBpK0G3eJQA//Tmyhgtq
+         obz/UaoHHSAD9wsVfs2s8JXXOg/y2kQ8QJUTIYkEPa7m9MuWDTvlNhsELHSK8roztNV7
+         P0lQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=3IlGfuqfvV9fpgiakl3Zedq8SJ8pVA1YoJDDWXoWvCE=;
+        fh=uv4PlPXfRwQaA2TCfXYcV1GH4uHy6ekmeZHOFrou7lE=;
+        b=KM7H7EXcFnyxpS3DszC/42ZVW4NHVCrpP4AVbZaDmGJQHsLt/ayM/mWTSWHwY0u/np
+         vZ7IyfzqsJz00Y122H6qmIioO4p+4eA91VyeU2QoL0uTmVwZVfLjM4B+5TAoz2AIF6R3
+         JUk414oDfzP23/Fp6FJDT5EbhKcVl6457VUw7KuXDUhg+AHH+m5LyMH1YLSTInI03EaM
+         PEwILEHQmOTR7QYvg1osxzU3cYkg5HQszPne5/TH8KUdaAYpHMf3OMoPRhFkVwrptZUp
+         i6ouiC223z9pBRs3kB6+TIq/szA1Q7B4w+LMPZ03ZTd/E5P7+LNNY1vfR3Y+OMindT0T
+         fFfQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=QY9h4N5r;
+       spf=pass (google.com: domain of fheryuga14@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=fheryuga14@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <fheryuga14@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 38308e7fff4ca-383654b8b44sor6218561fa.17.2026.01.14.10.26.33
+        for <fher.cardoza@gmail.com>
+        (Google Transport Security);
+        Wed, 14 Jan 2026 10:26:33 -0800 (PST)
+Received-SPF: pass (google.com: domain of fheryuga14@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=QY9h4N5r;
+       spf=pass (google.com: domain of fheryuga14@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=fheryuga14@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1768415193; x=1769019993; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=3IlGfuqfvV9fpgiakl3Zedq8SJ8pVA1YoJDDWXoWvCE=;
+        b=QY9h4N5rf5/W+P/h08EBOyLCZPFLII560ys7WDFeIhT7gqabyZWgVLrPZYIiWGuELE
+         sNW1up3OI0nLXxyKh5uHoENi7l0eqe8eo7ubX6uqmJWV90jDAgXxUVRIxLiLQHUur29h
+         pGrewHovy3pWwS4J2lSNucvTnrQHqQsEESSVFZSGJNHtgTCX5RPGBJUdncrQxSNc4qaD
+         G6Lqxvd3weARCtwOImt/79HeMszwN1ZLVAJ8QhRkSz4cccTmZ3i0CCABjkq/REhGOXjA
+         DUkC+FxoMhjE7rJQpd9r7fTSlBquEX31IQmhCVo9cpjRfXZaktojk9KxAD+XD9eR4x83
+         U+Kw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1768415193; x=1769019993;
+        h=to:subject:message-id:date:from:mime-version:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=3IlGfuqfvV9fpgiakl3Zedq8SJ8pVA1YoJDDWXoWvCE=;
+        b=a7LXYJ6ni3P3BSKamOvKjxJEvIyhc8tX5/4uxBddHf0StsGpDjK9KFe5hYpV+erPnm
+         lb7B8H413K8mrIPAbS+0UnbbPSV7z90CKnC/RJZsLA74B4xjVAKWU4LrBV/2ocr84hvt
+         6vanEMlhCQb9If2l/VeEzL4HZZQ8Ifs1mLomY0ugTpkS544KCl/aOlRM6nVpAo9qUxbg
+         bEUx1ZASQyida1h1jhPEkukUihpU9+QIomPie+p/T3CXUISqqv5hShwLL5zdd78tbxmW
+         35eUvu4YRdRlesvhTMKyzlkaORkZ8q+nto55PEKhl4Pu2IHNG1AQM4RhskVN7uKOIdzd
+         kc/w==
+X-Gm-Message-State: AOJu0YwvL1DjTmTwamvWMVwTcCsZ9xn0ETNtcG0MtAeanIMVwadIb9Tm
+	K5Iw+Qk/XVy8ZG5zjVcFNdvbMsX0atVKDb6oMZ9FlRPHgWVIY1LhO1c8crUOsMatueS1MkBFHIY
+	+UtRzW1c0YkyvD1L/lJsgvmfUPVEYq5ACAw==
+X-Gm-Gg: AY/fxX7kqrOAaPVBUuiU+oZuzPSSmUOUCTJotKGBRKEyzwihnZLZfL5rk5q41ESu8KT
+	eM7BTOF2i34YqZtpF/Rd3xVBIcDYIUJmhWLP1O2BH9YLRtg9zi0Hsz/1qHfjs1PlpE4OMbHoyYo
+	HDJDBZ2I5k/1HdD48yxB4yGIBMfcYiuw8XC0fz4J+ZU3oSr2M7+cl+L0TKbc0A9JCkzpeFq5uVX
+	1olRbGC72vECsXLEynTnjNivzNWf1GYdrQHVCVUgNhOh6EE6mBC0xXJXnLWzrhEwEep
+X-Received: by 2002:a2e:a547:0:b0:37a:4714:ff39 with SMTP id
+ 38308e7fff4ca-3836073f687mr12828071fa.23.1768415192839; Wed, 14 Jan 2026
+ 10:26:32 -0800 (PST)
+MIME-Version: 1.0
+From: Fher <fheryuga14@gmail.com>
+Date: Wed, 14 Jan 2026 12:26:21 -0600
+X-Gm-Features: AZwV_QisNz5C-SykfsCYFB9DqY1KKdSUg4QgkBrUNHCyNgqcgh56DuMLSBCGxEM
+Message-ID: <CACmOtNaZGsK_TqxaXQPyyp2mw-WoVwPTK_9UaAZUgbp0tKHB8Q@mail.gmail.com>
+Subject: Email with no attachment
+To: Test <fher.cardoza@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000627aa906485d3ff1"
+
+--000000000000627aa906485d3ff1
+Content-Type: text/plain; charset="UTF-8"
+
+No attachment.
+
+--000000000000627aa906485d3ff1
+Content-Type: text/html; charset="UTF-8"
+
+<div dir="ltr"><div><div class="gmail_default" style="font-family:&quot;comic sans ms&quot;,sans-serif">No attachment.</div></div></div>
+
+--000000000000627aa906485d3ff1--
